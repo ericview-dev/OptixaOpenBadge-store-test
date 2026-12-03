@@ -1,0 +1,51 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "id": "urn:uuid:698224ec-44cc-420e-be07-ed7c0e469438",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "HTBAA Test Microbadge",
+  "issuer": {
+    "type": [
+      "Profile"
+    ],
+    "id": "did:key:z6MkqXsj6g4L4jd1oYvwBxcUHijmk1epjcVGBF9AAaPARnFH",
+    "name": "OptixaOpenBadge (test issuer)"
+  },
+  "validFrom": "2026-12-03T04:40:16.374Z",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "urn:uuid:6b0f3c2e-5a1d-4c8e-9f7a-2d4b8e1c0a01",
+      "type": [
+        "Achievement"
+      ],
+      "achievementType": "Badge",
+      "name": "HTBAA Test Microbadge",
+      "description": "A test badge for the OptixaOpenBadge issuer. It is not an HTBAA credential and certifies nothing about the holder.",
+      "criteria": {
+        "type": "Criteria",
+        "narrative": "Issued by hand to test the issuing pipeline. It makes no attendance or capability claim."
+      },
+      "image": {
+        "id": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI5NiIgZmlsbD0iIzBmM2QzZSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iODQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdmZDFjNyIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHBhdGggZD0iTTc4IDUyaDQ0TTg2IDUydjM0bC0yNiA1MGExMCAxMCAwIDAgMCA5IDE0aDYyYTEwIDEwIDAgMCAwIDktMTRsLTI2LTUwVjUyIiBmaWxsPSJub25lIiBzdHJva2U9IiNlOGY2ZjMiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTcwIDEyNGg2MGw5IDE4YTYgNiAwIDAgMS01IDhINjZhNiA2IDAgMCAxLTUtOHoiIGZpbGw9IiM3ZmQxYzciLz4KICA8dGV4dCB4PSIxMDAiIHk9IjE4MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlOGY2ZjMiIGxldHRlci1zcGFjaW5nPSIyIj5IVEJBQSBURVNUPC90ZXh0Pgo8L3N2Zz4K",
+        "type": "Image",
+        "caption": "HTBAA test microbadge: a flask on a teal disc"
+      }
+    }
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-03T04:40:16Z",
+    "verificationMethod": "did:key:z6MkqXsj6g4L4jd1oYvwBxcUHijmk1epjcVGBF9AAaPARnFH#z6MkqXsj6g4L4jd1oYvwBxcUHijmk1epjcVGBF9AAaPARnFH",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z5tHHzRBSfg96kiMmCP6qyiSohE8xjHYjeUeLgYydmagUVHcApbE7yGCPWYmrsqYddYCu8Wc2ntoPGoYUa7jqZRe9"
+  }
+}
